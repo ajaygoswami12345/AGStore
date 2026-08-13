@@ -17,8 +17,8 @@ import Cart from "./pages/Cart";
 import Login from "./pages/Login";
 import Register from "./pages/Register";
 import NotFoundPages from "./pages/NotFoundPage";
-import PostSingle from "./pages/postSingle";
-import Account from "./pages/account";
+import PostSingle from "./pages/PostSingle";
+import Account from "./pages/Account";
 
 import "./App.css";
 
