@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { LatestProducts } from '../../data/shopData'
 import { Link } from 'react-router-dom'
-import api from '../../Api/api'
+import api from '../../api/api'
 import { useCart } from '../../context/CartContext'
 
 const LatestProduct = () => {

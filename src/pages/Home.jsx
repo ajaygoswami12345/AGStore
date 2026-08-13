@@ -1,9 +1,9 @@
 import React from 'react'
-import ProductSlider from '../Components/Home/slider/ProductSlider'
-import ProductBanner from '../Components/Home/ProductBanner'
-import LatestProduct from '../Components/Home/LatestProduct'
-import Brands from '../Components/Home/Brands'
-import Blog from '../Components/Home/Blog'
+import ProductSlider from '../components/Home/slider/ProductSlider'
+import ProductBanner from '../components/Home/ProductBanner'
+import LatestProduct from '../components/Home/LatestProduct'
+import Brands from '../components/Home/Brands'
+import Blog from '../components/Home/Blog'
 const Home = () => {
   return (
     <div>

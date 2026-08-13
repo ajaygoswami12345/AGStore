@@ -5,9 +5,9 @@ import {
   Route,
 } from "react-router-dom";
 
-import Layout from "./Components/Layout/Layout";
-import MobileMenu from "./Components/UI/MobileMenu";
-import ProtectedRoute from "./Components/Auth/ProtectedRoute";
+import Layout from "./components/Layout/Layout";
+import MobileMenu from "./components/UI/MobileMenu";
+import ProtectedRoute from "./components/Auth/ProtectedRoute";
 
 import Home from "./pages/Home";
 import Shop from "./pages/Shop";

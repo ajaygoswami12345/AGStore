@@ -10,7 +10,7 @@ import {
   registerUser,
   logoutUser,
   getCurrentUser,
-} from "../Api/authApi";
+} from "../api/authApi";
 
 const AuthProvider = ({ children }) => {
   const [user, setUser] = useState(null);

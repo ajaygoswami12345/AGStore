@@ -4,7 +4,7 @@ import {
   getProducts,
   getCategories,
   getCategoriesByProduct,
-} from "../Api/api";
+} from "../api/api";
 
 import { useCart } from "../context/CartContext";
 

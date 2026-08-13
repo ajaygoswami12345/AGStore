@@ -1,7 +1,7 @@
 import React, { useState,useEffect } from 'react'
 import { Link } from 'react-router-dom'
 import { ProductCategories } from '../../data/shopData'
-import api from '../../Api/api'
+import api from '../../api/api'
 import cartImage from '../../assets/images/cat-image1.jpg'
 import Product from '../../pages/Product'
 const ProductBanner = () => {

@@ -1,9 +1,9 @@
 import React, { useEffect, useState } from 'react'
 import { useParams, Link } from 'react-router-dom'
-import api from '../Api/api'
-import LatestProduct from '../Components/Home/LatestProduct'
-import SingleProduct from '../Components/SingleProduct/SingleProduct'
-import Bredcrubs from '../Components/Layout/Bredcrubs'
+import api from '../api/api'
+import LatestProduct from '../components/Home/LatestProduct'
+import SingleProduct from '../components/SingleProduct/SingleProduct'
+import Bredcrubs from '../components/Layout/Bredcrubs'
 
 const Product = () => {
   const { id } = useParams()
